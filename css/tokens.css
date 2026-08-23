@@ -1,0 +1,39 @@
+/* AURELIA TRAVEL v2 — design tokens */
+:root{
+  --forest:#102A24;
+  --forest-2:#0B1F1B;
+  --forest-3:#183A32;
+  --sand:#EDE3D2;
+  --sand-2:#E4D5BE;
+  --cream:#FAF8F3;
+  --char:#171918;
+  --gold:#B79A62;
+  --gold-2:#96793F;
+  --white:#FFFFFF;
+
+  --ink:#1D211F;
+  --muted:#6E736E;
+  --line:rgba(23,25,24,.13);
+  --line-soft:rgba(23,25,24,.08);
+  --line-light:rgba(250,248,243,.22);
+
+  --serif:'Fraunces',Georgia,serif;
+  --sans:'Inter',system-ui,sans-serif;
+
+  --fs-hero:clamp(3.2rem,9.4vw,8.4rem);
+  --fs-h2:clamp(2.3rem,5vw,4.2rem);
+  --fs-h3:clamp(1.35rem,2.2vw,1.9rem);
+
+  --gutter:clamp(1.25rem,4.5vw,4.5rem);
+  --maxw:1560px;
+  --sp-sec:clamp(5.5rem,11vh,9.5rem);
+
+  --r-sm:3px;
+  --r-md:6px;
+
+  --ease:cubic-bezier(.22,1,.36,1);
+  --ease-cine:cubic-bezier(.25,1,.5,1);
+
+  --nav-h:84px;
+  --shadow-nav:0 1px 0 rgba(23,25,24,.06),0 12px 40px -18px rgba(16,42,36,.25);
+}

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PLAN YOUR JOURNEY — AURELIA TRAVEL</title>
+<meta name="description" content="Design your journey in seven steps — destination, dates, travelers, style, budget, details, review. A travel designer replies within 24 hours.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23102A24'/%3E%3Cpath d='M16 5l2.4 8.6L27 16l-8.6 2.4L16 27l-2.4-8.6L5 16l8.6-2.4z' fill='%23B79A62'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,6..144,400;0,6..144,460;0,6..144,520;0,6..144,560;0,6..144,640;1,6..144,400;1,6..144,460&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="pt" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="nav-logo" href="index.html" aria-label="Aurelia Travel home">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2 10 10 2-10 2-2 10-2-10-10-2 10-2z"/></svg>
+    AURELIA
+  </a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="destinations.html">Destinations</a>
+    <a href="experiences.html">Experiences</a>
+    <a href="index.html#collections">Collections</a>
+    <a href="journal.html">Journal</a>
+    <a href="about.html">About</a>
+  </nav>
+  <div class="nav-right">
+    <button class="nav-icon-btn" data-open-search>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <span class="nav-saved-txt">Search</span>
+    </button>
+    <button class="nav-icon-btn" data-open-saved>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7.5-4.6-9.8-9C.7 8.9 2.2 5.5 5.4 4.6 7.7 4 9.9 5.1 12 7c2.1-1.9 4.3-3 6.6-2.4 3.2.9 4.7 4.3 3.2 7.4-2.3 4.4-9.8 9-9.8 9z"/></svg>
+      <span class="nav-saved-txt">Saved</span>
+      <sup class="nav-saved-count">0</sup>
+    </button>
+    <a class="btn btn-forest btn-sm nav-cta" href="booking.html">BOOK A JOURNEY <span class="arr">→</span></a>
+    <button class="nav-menu" aria-expanded="false" aria-controls="overlayMenu" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="omenu" id="overlayMenu" aria-label="Menu">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="destinations.html">Destinations</a></li>
+    <li><a href="experiences.html">Experiences</a></li>
+    <li><a href="journal.html">Journal</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="booking.html">Book a Journey</a></li>
+  </ol>
+  <div class="omenu-foot">
+    <span>THE WORLD, BEAUTIFULLY EXPERIENCED.</span><span>HELLO@AURELIA.TRAVEL</span><span>+1 (800) 555-0184</span>
+  </div>
+</div>
+
+<div class="search-ov" role="dialog" aria-modal="true" aria-label="Search destinations">
+  <button class="search-close" aria-label="Close search">✕</button>
+  <div class="search-box">
+    <span class="micro gold">WHERE TO?</span>
+    <input type="search" placeholder="TRY “KYOTO” OR “ISLANDS”…" aria-label="Search destinations">
+  </div>
+  <div class="search-results"></div>
+</div>
+
+<aside class="saved-ov" aria-label="Saved destinations">
+  <button class="search-close" aria-label="Close saved list">✕</button>
+  <span class="micro gold">YOUR LIST</span>
+  <h3>SAVED <em style="color:var(--gold-2)">journeys.</em></h3>
+  <div class="saved-list"></div>
+  <div style="margin-top:1.6rem"><a class="btn btn-forest btn-sm" href="booking.html">PLAN FROM YOUR LIST <span class="arr">→</span></a></div>
+</aside>
+<div class="veil" aria-hidden="true"></div>
+
+<main id="main">
+  <section class="page-hero" style="padding-bottom:clamp(1.5rem,3vh,2.5rem)">
+    <div class="container">
+      <span class="micro gold"><span class="rule"></span>AURELIA — JOURNEY BUILDER</span>
+      <h1>PLAN YOUR <em>journey.</em></h1>
+      <p class="lead">Seven short steps. Your answers go straight to a human travel designer — expect a first sketch within 24 hours.</p>
+    </div>
+  </section>
+
+  <section class="container" style="padding-bottom:var(--sp-sec)">
+    <div class="bk-wrap">
+      <aside class="bk-progress" aria-label="Booking progress">
+        <button class="bk-step-label" type="button"><span class="n">01</span><span class="lbl-t">DESTINATION</span></button>
+        <button class="bk-step-label" type="button"><span class="n">02</span><span class="lbl-t">DATES</span></button>
+        <button class="bk-step-label" type="button"><span class="n">03</span><span class="lbl-t">TRAVELERS</span></button>
+        <button class="bk-step-label" type="button"><span class="n">04</span><span class="lbl-t">EXPERIENCE</span></button>
+        <button class="bk-step-label" type="button"><span class="n">05</span><span class="lbl-t">BUDGET</span></button>
+        <button class="bk-step-label" type="button"><span class="n">06</span><span class="lbl-t">DETAILS</span></button>
+        <button class="bk-step-label" type="button"><span class="n">07</span><span class="lbl-t">REVIEW</span></button>
+        <div class="bk-bar" aria-hidden="true"><i></i></div>
+        <span class="micro" style="color:var(--muted)">SAVE &amp; CONTINUE LATER — ANY TIME</span>
+      </aside>
+
+      <form data-booking novalidate>
+        <div class="bk-stage">
+
+          <!-- 01 DESTINATION -->
+          <section class="bk-pane active" aria-label="Step 1 — Destination">
+            <h2>WHERE SHOULD <em>we take you?</em></h2>
+            <p class="sub">Pick one — you can always change your mind later.</p>
+            <div class="bk-dests" data-bk-dests></div>
+            <div class="bk-actions"><button class="btn btn-forest" type="button" data-bk-next>NEXT <span class="arr">→</span></button></div>
+          </section>
+
+          <!-- 02 DATES -->
+          <section class="bk-pane" aria-label="Step 2 — Dates">
+            <h2>WHEN WOULD YOU <em>like to travel?</em></h2>
+            <p class="sub">Approximate is fine — flexible dates often unlock the best rooms.</p>
+            <div class="bk-row2">
+              <div class="bk-field"><label for="bkMonth">MONTH</label><select id="bkMonth" data-bk-month></select></div>
+              <div class="bk-field"><label for="bkYear">YEAR</label><select id="bkYear" data-bk-year></select></div>
+            </div>
+            <div class="bk-actions">
+              <button class="btn btn-line" type="button" data-bk-back>← BACK</button>
+              <button class="btn btn-forest" type="button" data-bk-next>NEXT <span class="arr">→</span></button>
+            </div>
+          </section>
+
+          <!-- 03 TRAVELERS -->
+          <section class="bk-pane" aria-label="Step 3 — Travelers">
+            <h2>WHO IS <em>travelling?</em></h2>
+            <p class="sub">Include anyone whose happiness you're responsible for.</p>
+            <div class="bk-row2">
+              <div class="bk-field">
+                <label>ADULTS</label>
+                <div class="stepper">
+                  <button type="button" data-step="adults-" aria-label="Fewer adults">−</button>
+                  <span class="val" data-bk-adults>2</span>
+                  <button type="button" data-step="adults+" aria-label="More adults">+</button>
+                </div>
+              </div>
+              <div class="bk-field">
+                <label>CHILDREN</label>
+                <div class="stepper">
+                  <button type="button" data-step="children-" aria-label="Fewer children">−</button>
+                  <span class="val" data-bk-children>0</span>
+                  <button type="button" data-step="children+" aria-label="More children">+</button>
+                </div>
+              </div>
+            </div>
+            <div class="bk-actions">
+              <button class="btn btn-line" type="button" data-bk-back>← BACK</button>
+              <button class="btn btn-forest" type="button" data-bk-next>NEXT <span class="arr">→</span></button>
+            </div>
+          </section>
+
+          <!-- 04 STYLE -->
+          <section class="bk-pane" aria-label="Step 4 — Travel style">
+            <h2>WHAT KIND OF <em>experience?</em></h2>
+            <p class="sub">Choose the mood. We'll tune the itinerary to match.</p>
+            <div class="bk-opts" data-bk-styles></div>
+            <div class="bk-actions">
+              <button class="btn btn-line" type="button" data-bk-back>← BACK</button>
+              <button class="btn btn-forest" type="button" data-bk-next>NEXT <span class="arr">→</span></button>
+            </div>
+          </section>
+
+          <!-- 05 BUDGET -->
+          <section class="bk-pane" aria-label="Step 5 — Budget">
+            <h2>A FRAME FOR <em>the budget?</em></h2>
+            <p class="sub">Per party, excluding flights. Optional — but it sharpens the sketch.</p>
+            <div class="bk-budgets" data-bk-budgets></div>
+            <div class="bk-actions">
+              <button class="btn btn-line" type="button" data-bk-back>← BACK</button>
+              <button class="btn btn-forest" type="button" data-bk-next>NEXT <span class="arr">→</span></button>
+            </div>
+          </section>
+
+          <!-- 06 CONTACT -->
+          <section class="bk-pane" aria-label="Step 6 — Contact details">
+            <h2>WHERE DO WE <em>send the sketch?</em></h2>
+            <p class="sub">A designer replies personally — no drip campaigns, ever.</p>
+            <div class="bk-field"><label for="bkName">FULL NAME</label><input id="bkName" type="text" data-bk-name placeholder="Elena Moretti" autocomplete="name"></div>
+            <div class="bk-row2">
+              <div class="bk-field"><label for="bkEmail">EMAIL</label><input id="bkEmail" type="email" data-bk-email placeholder="elena@example.com" autocomplete="email"></div>
+              <div class="bk-field"><label for="bkPhone">PHONE (OPTIONAL)</label><input id="bkPhone" type="tel" data-bk-phone placeholder="+1 555 000 1234" autocomplete="tel"></div>
+            </div>
+            <div class="bk-actions">
+              <button class="btn btn-line" type="button" data-bk-back>← BACK</button>
+              <button class="btn btn-forest" type="button" data-bk-next>REVIEW MY JOURNEY <span class="arr">→</span></button>
+            </div>
+          </section>
+
+          <!-- 07 REVIEW -->
+          <section class="bk-pane" aria-label="Step 7 — Review">
+            <h2>LOOKS LIKE <em>a journey.</em></h2>
+            <p class="sub">Check the details below — then leave the rest to us.</p>
+            <div class="review" data-review></div>
+            <div class="bk-actions">
+              <button class="btn btn-line" type="button" data-bk-back>← BACK</button>
+              <button class="btn btn-gold btn-lg" type="submit" data-magnetic>REQUEST MY JOURNEY <span class="arr">→</span></button>
+            </div>
+          </section>
+
+        </div>
+        <div class="bk-actions" style="justify-content:space-between;margin-top:1.8rem">
+          <p class="bk-error" role="alert" aria-live="polite"></p>
+          <button class="bk-save" type="button" data-bk-save>SAVE &amp; CONTINUE LATER</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <a class="nav-logo" href="index.html">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2 10 10 2-10 2-2 10-2-10-10-2 10-2z"/></svg>
+        AURELIA
+      </a>
+      <p>Curated journeys for people who want to experience more than a destination. Est. 2008.</p>
+      <form class="newsletter" onsubmit="event.preventDefault();window.__aureliaNews?.(this)">
+        <input type="email" placeholder="NOTES FROM THE ROAD — MONTHLY" aria-label="Email for newsletter" required>
+        <button type="submit">JOIN →</button>
+      </form>
+    </div>
+    <nav aria-label="Footer — destinations">
+      <h4>DESTINATIONS</h4>
+      <div class="footer-links">
+        <a href="detail.html?id=italy">Italy</a><a href="detail.html?id=japan">Japan</a><a href="detail.html?id=greece">Greece</a>
+        <a href="detail.html?id=morocco">Morocco</a><a href="detail.html?id=switzerland">Switzerland</a><a href="detail.html?id=maldives">Maldives</a>
+      </div>
+    </nav>
+    <nav aria-label="Footer — company">
+      <h4>COMPANY</h4>
+      <div class="footer-links">
+        <a href="about.html">About</a><a href="experiences.html">Experiences</a><a href="index.html#collections">Collections</a>
+        <a href="journal.html">Journal</a><a href="booking.html">Book a Journey</a>
+      </div>
+    </nav>
+    <nav aria-label="Footer — support">
+      <h4>SUPPORT</h4>
+      <div class="footer-links">
+        <a href="article.html?id=art-of-slow-travel">Travel Tips</a><a href="booking.html">Start Planning</a>
+        <a href="#">FAQ</a><a href="#">Privacy</a><a href="#">Terms</a>
+      </div>
+    </nav>
+  </div>
+  <div class="container footer-meta">
+    <span>© 2026 AURELIA TRAVEL — PORTFOLIO CONCEPT</span>
+    <span>THE WORLD, BEAUTIFULLY EXPERIENCED.</span>
+  </div>
+  <div class="footer-word" aria-hidden="true">AURELIA</div>
+</footer>
+
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="assets/vendor/lenis.min.js" defer></script>
+<script type="module">
+  import('./js/main.js').then(m=>{
+    window.__aureliaNews = (form)=>{ if(!form.reportValidity())return; m.toast('Welcome aboard — first letter arrives soon ✦'); form.reset(); };
+    return import('./js/booking.js');
+  });
+</script>
+</body>
+</html>

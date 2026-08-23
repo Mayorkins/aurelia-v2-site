@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABOUT — AURELIA TRAVEL</title>
+<meta name="description" content="We believe travel changes us. Meet the designers, philosophy and partners behind Aurelia Travel.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23102A24'/%3E%3Cpath d='M16 5l2.4 8.6L27 16l-8.6 2.4L16 27l-2.4-8.6L5 16l8.6-2.4z' fill='%23B79A62'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,6..144,400;0,6..144,460;0,6..144,520;0,6..144,560;0,6..144,640;1,6..144,400;1,6..144,460&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="pt" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="nav-logo" href="index.html" aria-label="Aurelia Travel home">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2 10 10 2-10 2-2 10-2-10-10-2 10-2z"/></svg>
+    AURELIA
+  </a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="destinations.html">Destinations</a>
+    <a href="experiences.html">Experiences</a>
+    <a href="index.html#collections">Collections</a>
+    <a href="journal.html">Journal</a>
+    <a href="about.html" class="active">About</a>
+  </nav>
+  <div class="nav-right">
+    <button class="nav-icon-btn" data-open-search>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <span class="nav-saved-txt">Search</span>
+    </button>
+    <button class="nav-icon-btn" data-open-saved>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7.5-4.6-9.8-9C.7 8.9 2.2 5.5 5.4 4.6 7.7 4 9.9 5.1 12 7c2.1-1.9 4.3-3 6.6-2.4 3.2.9 4.7 4.3 3.2 7.4-2.3 4.4-9.8 9-9.8 9z"/></svg>
+      <span class="nav-saved-txt">Saved</span>
+      <sup class="nav-saved-count">0</sup>
+    </button>
+    <a class="btn btn-forest btn-sm nav-cta" href="booking.html">BOOK A JOURNEY <span class="arr">→</span></a>
+    <button class="nav-menu" aria-expanded="false" aria-controls="overlayMenu" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="omenu" id="overlayMenu" aria-label="Menu">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="destinations.html">Destinations</a></li>
+    <li><a href="experiences.html">Experiences</a></li>
+    <li><a href="journal.html">Journal</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="booking.html">Book a Journey</a></li>
+  </ol>
+  <div class="omenu-foot">
+    <span>THE WORLD, BEAUTIFULLY EXPERIENCED.</span><span>HELLO@AURELIA.TRAVEL</span><span>+1 (800) 555-0184</span>
+  </div>
+</div>
+
+<div class="search-ov" role="dialog" aria-modal="true" aria-label="Search destinations">
+  <button class="search-close" aria-label="Close search">✕</button>
+  <div class="search-box">
+    <span class="micro gold">WHERE TO?</span>
+    <input type="search" placeholder="TRY “KYOTO” OR “ISLANDS”…" aria-label="Search destinations">
+  </div>
+  <div class="search-results"></div>
+</div>
+
+<aside class="saved-ov" aria-label="Saved destinations">
+  <button class="search-close" aria-label="Close saved list">✕</button>
+  <span class="micro gold">YOUR LIST</span>
+  <h3>SAVED <em style="color:var(--gold-2)">journeys.</em></h3>
+  <div class="saved-list"></div>
+  <div style="margin-top:1.6rem"><a class="btn btn-forest btn-sm" href="booking.html">PLAN FROM YOUR LIST <span class="arr">→</span></a></div>
+</aside>
+<div class="veil" aria-hidden="true"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <span class="micro gold"><span class="rule"></span>AURELIA — SINCE 2008</span>
+      <h1>WE BELIEVE TRAVEL <em>changes us.</em></h1>
+      <p class="lead">And we've spent eighteen years proving it — one blank-page itinerary at a time.</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="container" style="padding-bottom:var(--sp-sec)">
+    <div class="about-story">
+      <div>
+        <span class="micro gold"><span class="rule"></span>OUR STORY</span>
+        <h2 class="h2" data-split style="font-size:clamp(1.9rem,3.6vw,3.2rem);margin-top:1.2rem">IT STARTED WITH A<br><em>missed ferry.</em></h2>
+        <p class="rv" style="color:var(--muted);margin-top:1.5rem">In 2008 our founder missed the last ferry off a Greek island and was adopted for the night by a family of fishermen. The grilled octopus was average. The conversation was not. She came home and cancelled every templated itinerary her agency had ever sold.</p>
+        <p class="rv" style="color:var(--muted);margin-top:1.1rem">Today Aurelia is a small team of designers, former guides and food-obsessives spread across eleven countries. We still work the same way: walk it first, decline most of it, and design the rest around the traveler — never the other way round.</p>
+      </div>
+      <div class="rev-img" data-maskrev style="aspect-ratio:4/4.4;border-radius:var(--r-md)">
+        <img src="assets/img/journal-slow.jpg" alt="A train window view through the mountains" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <section style="background:var(--sand);padding-block:var(--sp-sec)">
+    <div class="container">
+      <header class="sec-head">
+        <span class="micro gold"><span class="rule"></span>OUR PHILOSOPHY</span>
+        <h2 class="h2" data-split>THREE PROMISES <em>we keep.</em></h2>
+      </header>
+      <div class="philo-grid">
+        <div class="philo-item rv">
+          <span class="micro gold">01</span>
+          <h3>PEOPLE OVER PACKAGES</h3>
+          <p>Your itinerary is drawn by a human who will know your name, your pace, and how you take your coffee — before you board.</p>
+        </div>
+        <div class="philo-item rv">
+          <span class="micro gold">02</span>
+          <h3>FEWER, BETTER, DEEPER</h3>
+          <p>We sell eight destinations we know by heart rather than eighty we've read about. Depth beats breadth, every time.</p>
+        </div>
+        <div class="philo-item rv">
+          <span class="micro gold">03</span>
+          <h3>LEAVE IT BETTER</h3>
+          <p>Family-run hotels, local guides, conservation levies built into every quote — travel that pays the places it visits.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="sec-pad">
+    <div class="container">
+      <div class="stat-row">
+        <div class="st rv"><div class="v"><span data-count="18">18</span></div><div class="k">YEARS DESIGNING</div></div>
+        <div class="st rv"><div class="v"><span data-count="84">84</span></div><div class="k">COUNTRIES SCOUTED</div></div>
+        <div class="st rv"><div class="v"><span data-count="240">240</span><em>+</em></div><div class="k">LOCAL EXPERTS</div></div>
+        <div class="st rv"><div class="v"><span data-count="96" data-suffix="%">96%</span></div><div class="k">TRAVEL WITH US AGAIN</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="sec-pad" style="background:var(--cream);padding-top:0">
+    <div class="container">
+      <header class="sec-head">
+        <span class="micro gold"><span class="rule"></span>OUR TRAVEL EXPERTS</span>
+        <h2 class="h2" data-split>THE PEOPLE <em>on your side.</em></h2>
+      </header>
+      <div class="team-grid">
+        <article class="team-card rv">
+          <div class="t-img rev-img" data-maskrev><img src="assets/img/team-1.jpg" alt="Elena Vasquez, founder of Aurelia Travel" loading="lazy"></div>
+          <h3>ELENA VASQUEZ</h3>
+          <div class="role">FOUNDER — HEAD OF DESIGN</div>
+          <p>Missed a ferry in 2008, founded an agency about it. Still scouts every new destination first.</p>
+        </article>
+        <article class="team-card rv">
+          <div class="t-img rev-img" data-maskrev><img src="assets/img/team-2.jpg" alt="Marcus Chen, senior journey designer" loading="lazy"></div>
+          <h3>MARCUS CHEN</h3>
+          <div class="role">SENIOR JOURNEY DESIGNER — ASIA</div>
+          <p>Nine years in Kyoto. Books the tea masters you can't find, at hours the crowds don't know.</p>
+        </article>
+        <article class="team-card rv">
+          <div class="t-img rev-img" data-maskrev><img src="assets/img/team-3.jpg" alt="Amara Okafor, head of experiences" loading="lazy"></div>
+          <h3>AMARA OKAFOR</h3>
+          <div class="role">HEAD OF EXPERIENCES — AFRICA &amp; BEYOND</div>
+          <p>Ex-safari guide. Believes every itinerary needs one night with no plan at all.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERS -->
+  <section class="container" style="padding-bottom:var(--sp-sec)">
+    <span class="micro gold" style="display:block;margin-bottom:1.8rem"><span class="rule"></span>OUR PARTNERS</span>
+    <div class="partners rv">
+      <span>TERRAMAR HOTELS</span><span>HELIO RAIL</span><span>AZUR AIRWAYS</span><span>MERIDIAN SAFARIS</span><span>CALMA SPA COLLECTION</span>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section class="container" style="padding-bottom:var(--sp-sec)">
+    <header class="sec-head">
+      <span class="micro gold"><span class="rule"></span>WHERE WE WORK</span>
+      <h2 class="h2" data-split>DESTINATIONS <em>we serve.</em></h2>
+    </header>
+    <div class="wmap-wrap rv" data-wmap>
+      <svg viewBox="0 0 1000 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+      <div class="map-tip" role="status"></div>
+      <div class="map-panel" aria-label="Destination preview">
+        <button class="map-close" aria-label="Close preview">✕</button>
+        <div class="mp-img"><img src="assets/img/dest-japan.jpg" alt=""></div>
+        <div class="mp-body">
+          <span class="micro gold mp-cat">KYOTO &amp; BEYOND</span>
+          <h3>JAPAN</h3>
+          <p class="mp-meta">BEST MAR – MAY · 10–14 DAYS · FROM $3,200 / PERSON</p>
+          <a class="tlink" href="detail.html?id=japan">EXPLORE <span class="tl-line"></span><span class="arr">→</span></a>
+        </div>
+      </div>
+      <span class="wmap-hint micro">CLICK A POINT TO PREVIEW THE JOURNEY</span>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="background:var(--sand);padding-block:clamp(3.5rem,7vh,5.5rem)">
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap">
+      <div>
+        <h2 class="h2" data-split style="font-size:clamp(1.7rem,3.4vw,2.6rem)">COME SAY <em>hello.</em></h2>
+        <p class="lead" style="margin-top:1rem">First conversations are free, unhurried and genuinely useful — even if you never book.</p>
+      </div>
+      <a class="btn btn-forest btn-lg" data-magnetic href="booking.html">START THE CONVERSATION <span class="arr">→</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <a class="nav-logo" href="index.html">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2 10 10 2-10 2-2 10-2-10-10-2 10-2z"/></svg>
+        AURELIA
+      </a>
+      <p>Curated journeys for people who want to experience more than a destination. Est. 2008.</p>
+      <form class="newsletter" onsubmit="event.preventDefault();window.__aureliaNews?.(this)">
+        <input type="email" placeholder="NOTES FROM THE ROAD — MONTHLY" aria-label="Email for newsletter" required>
+        <button type="submit">JOIN →</button>
+      </form>
+    </div>
+    <nav aria-label="Footer — destinations">
+      <h4>DESTINATIONS</h4>
+      <div class="footer-links">
+        <a href="detail.html?id=italy">Italy</a><a href="detail.html?id=japan">Japan</a><a href="detail.html?id=greece">Greece</a>
+        <a href="detail.html?id=morocco">Morocco</a><a href="detail.html?id=switzerland">Switzerland</a><a href="detail.html?id=maldives">Maldives</a>
+      </div>
+    </nav>
+    <nav aria-label="Footer — company">
+      <h4>COMPANY</h4>
+      <div class="footer-links">
+        <a href="about.html">About</a><a href="experiences.html">Experiences</a><a href="index.html#collections">Collections</a>
+        <a href="journal.html">Journal</a><a href="booking.html">Book a Journey</a>
+      </div>
+    </nav>
+    <nav aria-label="Footer — support">
+      <h4>SUPPORT</h4>
+      <div class="footer-links">
+        <a href="article.html?id=art-of-slow-travel">Travel Tips</a><a href="booking.html">Start Planning</a>
+        <a href="#">FAQ</a><a href="#">Privacy</a><a href="#">Terms</a>
+      </div>
+    </nav>
+  </div>
+  <div class="container footer-meta">
+    <span>© 2026 AURELIA TRAVEL — PORTFOLIO CONCEPT</span>
+    <span>THE WORLD, BEAUTIFULLY EXPERIENCED.</span>
+  </div>
+  <div class="footer-word" aria-hidden="true">AURELIA</div>
+</footer>
+
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="assets/vendor/lenis.min.js" defer></script>
+<script type="module">
+  import('./js/main.js').then(m=>{
+    window.__aureliaNews = (form)=>{ if(!form.reportValidity())return; m.toast('Welcome aboard — first letter arrives soon ✦'); form.reset(); };
+    return import('./js/about.js');
+  });
+</script>
+</body>
+</html>

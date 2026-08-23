@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AURELIA TRAVEL — THE WORLD, BEAUTIFULLY EXPERIENCED</title>
+<meta name="description" content="Curated luxury journeys, cultural trips and bespoke vacations — designed around you by Aurelia Travel.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23102A24'/%3E%3Cpath d='M16 5l2.4 8.6L27 16l-8.6 2.4L16 27l-2.4-8.6L5 16l8.6-2.4z' fill='%23B79A62'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,6..144,400;0,6..144,460;0,6..144,520;0,6..144,560;0,6..144,640;1,6..144,400;1,6..144,460&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="pt" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a class="nav-logo" href="index.html" aria-label="Aurelia Travel home">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2 10 10 2-10 2-2 10-2-10-10-2 10-2z"/></svg>
+    AURELIA
+  </a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="destinations.html">Destinations</a>
+    <a href="experiences.html">Experiences</a>
+    <a href="index.html#collections">Collections</a>
+    <a href="journal.html">Journal</a>
+    <a href="about.html">About</a>
+  </nav>
+  <div class="nav-right">
+    <button class="nav-icon-btn" data-open-search>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <span class="nav-saved-txt">Search</span>
+    </button>
+    <button class="nav-icon-btn" data-open-saved>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7.5-4.6-9.8-9C.7 8.9 2.2 5.5 5.4 4.6 7.7 4 9.9 5.1 12 7c2.1-1.9 4.3-3 6.6-2.4 3.2.9 4.7 4.3 3.2 7.4-2.3 4.4-9.8 9-9.8 9z"/></svg>
+      <span class="nav-saved-txt">Saved</span>
+      <sup class="nav-saved-count">0</sup>
+    </button>
+    <a class="btn btn-forest btn-sm nav-cta" href="booking.html">BOOK A JOURNEY <span class="arr">→</span></a>
+    <button class="nav-menu" aria-expanded="false" aria-controls="overlayMenu" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ============ FULLSCREEN MENU ============ -->
+<div class="omenu" id="overlayMenu" aria-label="Menu">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="destinations.html">Destinations</a></li>
+    <li><a href="experiences.html">Experiences</a></li>
+    <li><a href="journal.html">Journal</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="booking.html">Book a Journey</a></li>
+  </ol>
+  <div class="omenu-foot">
+    <span>THE WORLD, BEAUTIFULLY EXPERIENCED.</span>
+    <span>HELLO@AURELIA.TRAVEL</span>
+    <span>+1 (800) 555-0184</span>
+  </div>
+</div>
+
+<!-- ============ SEARCH OVERLAY ============ -->
+<div class="search-ov" role="dialog" aria-modal="true" aria-label="Search destinations">
+  <button class="search-close" aria-label="Close search">✕</button>
+  <div class="search-box">
+    <span class="micro gold">WHERE TO?</span>
+    <input type="search" placeholder="TRY “KYOTO” OR “ISLANDS”…" aria-label="Search destinations">
+  </div>
+  <div class="search-results"></div>
+</div>
+
+<!-- ============ SAVED DRAWER ============ -->
+<aside class="saved-ov" aria-label="Saved destinations">
+  <button class="search-close" aria-label="Close saved list">✕</button>
+  <span class="micro gold">YOUR LIST</span>
+  <h3>SAVED <em style="color:var(--gold-2)">journeys.</em></h3>
+  <div class="saved-list"></div>
+  <div style="margin-top:1.6rem"><a class="btn btn-forest btn-sm" href="booking.html">PLAN FROM YOUR LIST <span class="arr">→</span></a></div>
+</aside>
+<div class="veil" aria-hidden="true"></div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" aria-label="Aurelia Travel">
+  <div class="hero-stage">
+    <div class="hero-bg" data-px="30"><img src="assets/img/hero-amalfi.jpg" alt="The Amalfi Coast at golden hour, pastel villages stacked above the Mediterranean" fetchpriority="high"></div>
+    <div class="hero-shade" data-px="10"></div>
+    <div class="hero-inner container">
+      <span class="micro light" style="display:flex;align-items:center"><span class="rule" style="background:var(--gold)"></span>AURELIA TRAVEL — EST. 2008</span>
+      <h1 class="hero-title h-hero">
+        <span class="h-line" style="display:block;overflow:hidden"><span style="display:inline-block">THE WORLD</span></span>
+        <span class="h-line" style="display:block;overflow:hidden"><span style="display:inline-block">IS <em>waiting.</em></span></span>
+      </h1>
+      <p class="hero-copy">Curated journeys for people who want to experience more than a destination.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-gold btn-lg" data-magnetic href="destinations.html">EXPLORE JOURNEYS <span class="arr">→</span></a>
+        <a class="btn btn-line light btn-lg" data-magnetic href="booking.html">PLAN MY TRIP</a>
+      </div>
+    </div>
+    <div class="hero-loc" data-px="6">
+      <span class="micro light">SHOT ON LOCATION</span>
+      <span class="serif" style="font-size:1.5rem;text-transform:uppercase;display:block;margin-top:.4rem">AMALFI COAST</span>
+      <span class="micro light" style="margin-top:.2rem">ITALY — APRIL</span>
+    </div>
+    <a class="hero-scroll" href="#discover">SCROLL TO EXPLORE<i aria-hidden="true"></i></a>
+    <div class="hero-wipe" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- ============ DISCOVER ============ -->
+<section class="disc sec-pad" id="discover">
+  <div class="container">
+    <div class="disc-top">
+      <header class="sec-head" style="margin:0">
+        <span class="micro gold"><span class="rule"></span>01 — DISCOVER THE WORLD</span>
+        <h2 class="h2" data-split>WHERE WILL<br><em>you go next?</em></h2>
+      </header>
+      <div class="rail-ui">
+        <button class="rail-arrow" data-rail-prev aria-label="Previous destinations">←</button>
+        <button class="rail-arrow" data-rail-next aria-label="Next destinations">→</button>
+        <div class="rail-progress" aria-hidden="true"><i></i></div>
+      </div>
+    </div>
+  </div>
+  <div class="rail-wrap">
+    <div class="rail" data-rail aria-label="Destination carousel — drag or use arrows">
+      <a class="dcard" href="detail.html?id=japan">
+        <img src="assets/img/dest-japan.jpg" alt="Vermilion torii gates in Kyoto" loading="lazy" draggable="false">
+        <span class="dcard-idx micro light">01 — ASIA</span>
+        <button class="heart" data-id="japan" aria-pressed="false" aria-label="Save Japan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.8-9C.7 8.9 2.2 5.5 5.4 4.6 7.7 4 9.9 5.1 12 7c2.1-1.9 4.3-3 6.6-2.4 3.2.9 4.7 4.3 3.2 7.4-2.3 4.4-9.8 9-9.8 9z"/></svg></button>
+        <div class="dcard-body">
+          <h3>JAPAN</h3>
+          <p>Ancient traditions. Neon nights. Endless discovery.</p>
+          <div class="dcard-meta"><span class="micro light">22 EXPERIENCES</span><span class="micro light">EXPLORE JAPAN <span class="arr">→</span></span></div>
+        </div>
+      </a>
+      <a class="dcard" href="detail.html?id=italy">
+        <img src="assets/img/dest-italy.jpg" alt="Sunlit steps in Positano" loading="lazy" draggable="false">
+        <span class="dcard-idx micro light">02 — EUROPE</span>
+        <button class="heart" data-id="italy" aria-pressed="false" aria-label="Save Italy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.8-9C.7 8.9 2.2 5.5 5.4 4.6 7.7 4 9.9 5.1 12 7c2.1-1.9 4.3-3 6.6-2.4 3.2.9 4.7 4.3 3.2 7.4-2.3 4.4-9.8 9-9.8 9z"/></svg></button>
+        <div class="dcard-body">
+          <h3>ITALY</h3>
+          <p>Lemon groves, vertical villages, la dolce vita distilled.</p>
+          <div class="dcard-meta"><span class="micro light">14 EXPERIENCES</span><span class="micro light">EXPLORE ITALY <span class="arr">→</span></span></div>
+        </div>
+      </a>
+      <a class="dcard" href="detail.html?id=greece">
+        <img src="assets/img/dest-greece.jpg" alt="Santorini caldera in late light" loading="lazy" draggable="false">
+        <span class="dcard-idx micro light">03 — EUROPE</span>
+        <button class="heart" data-id="greece" aria-pressed="false" aria-label="Save Greece"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.8-9C.7 8.9 2.2 5.5 5.4 4.6 7.7 4 9.9 5.1 12 7c2.1-1.9 4.3-3 6.6-2.4 3.2.9 4.7 4.3 3.2 7.4-2.3 4.4-9.8 9-9.8 9z"/></svg></button>
+        <div class="dcard-body">
+          <h3>GREECE</h3>
+          <p>Whitewash and wine-dark seas. The light poets describe.</p>
+          <div class="dcard-meta"><span class="micro light">11 EXPERIENCES</span><span class="micro light">EXPLORE GREECE <span class="arr">→</span></span></div>
+        </div>
+      </a>
+      <a class="dcard" href="detail.html?id=morocco">
+        <img src="assets/img/dest-morocco.jpg" alt="A riad courtyard in Marrakech" loading="lazy" draggable="false">
+        <span class="dcard-idx micro light">04 — AFRICA</span>
+        <button class="heart" data-id="morocco" aria-pressed="false" aria-label="Save Morocco"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.8-9C.7 8.9 2.2 5.5 5.4 4.6 7.7 4 9.9 5.1 12 7c2.1-1.9 4.3-3 6.6-2.4 3.2.9 4.7 4.3 3.2 7.4-2.3 4.4-9.8 9-9.8 9z"/></svg></button>
+        <div class="dcard-body">
+          <h3>MOROCCO</h3>
+          <p>Medinas, mountains and a desert that erases scale.</p>
+          <div class="dcard-meta"><span class="micro light">16 EXPERIENCES</span><span class="micro light">EXPLORE MOROCCO <span class="arr">→</span></span></div>
+        </div>
+      </a>
+      <a class="dcard" href="detail.html?id=switzerland">
+        <img src="assets/img/dest-swiss.jpg" alt="Alpine railway above a turquoise lake" loading="lazy" draggable="false">
+        <span class="dcard-idx micro light">05 — EUROPE</span>
+        <button class="heart" data-id="switzerland" aria-pressed="false" aria-label="Save Switzerland"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.8-9C.7 8.9 2.2 5.5 5.4 4.6 7.7 4 9.9 5.1 12 7c2.1-1.9 4.3-3 6.6-2.4 3.2.9 4.7 4.3 3.2 7.4-2.3 4.4-9.8 9-9.8 9z"/></svg></button>
+        <div class="dcard-body">
+          <h3>SWITZERLAND</h3>
+          <p>Railway windows designed by giants. Lakes that look retouched.</p>
+          <div class="dcard-meta"><span class="micro light">9 EXPERIENCES</span><span class="micro light">EXPLORE SWITZERLAND <span class="arr">→</span></span></div>
+        </div>
+      </a>
+      <a class="dcard" href="detail.html?id=maldives">
+        <img src="assets/img/dest-maldives.jpg" alt="Aerial of a Maldives atoll" loading="lazy" draggable="false">
+        <span class="dcard-idx micro light">06 — ASIA</span>
+        <button class="heart" data-id="maldives" aria-pressed="false" aria-label="Save Maldives"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.8-9C.7 8.9 2.2 5.5 5.4 4.6 7.7 4 9.9 5.1 12 7c2.1-1.9 4.3-3 6.6-2.4 3.2.9 4.7 4.3 3.2 7.4-2.3 4.4-9.8 9-9.8 9z"/></svg></button>
+        <div class="dcard-body">
+          <h3>MALDIVES</h3>
+          <p>A thousand islands of impossible blue.</p>
+          <div class="dcard-meta"><span class="micro light">7 EXPERIENCES</span><span class="micro light">EXPLORE MALDIVES <span class="arr">→</span></span></div>
+        </div>
+      </a>
+      <a class="dcard" href="detail.html?id=cape-town">
+        <img src="assets/img/dest-capetown.jpg" alt="Table Mountain above the beach" loading="lazy" draggable="false">
+        <span class="dcard-idx micro light">07 — AFRICA</span>
+        <button class="heart" data-id="cape-town" aria-pressed="false" aria-label="Save Cape Town"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.8-9C.7 8.9 2.2 5.5 5.4 4.6 7.7 4 9.9 5.1 12 7c2.1-1.9 4.3-3 6.6-2.4 3.2.9 4.7 4.3 3.2 7.4-2.3 4.4-9.8 9-9.8 9z"/></svg></button>
+        <div class="dcard-body">
+          <h3>CAPE TOWN</h3>
+          <p>Where a mountain meets an ocean and a city meets its vines.</p>
+          <div class="dcard-meta"><span class="micro light">8 EXPERIENCES</span><span class="micro light">EXPLORE CAPE TOWN <span class="arr">→</span></span></div>
+        </div>
+      </a>
+      <a class="dcard" href="detail.html?id=patagonia">
+        <img src="assets/img/dest-patagonia.jpg" alt="Granite towers of Patagonia at sunrise" loading="lazy" draggable="false">
+        <span class="dcard-idx micro light">08 — SOUTH AMERICA</span>
+        <button class="heart" data-id="patagonia" aria-pressed="false" aria-label="Save Patagonia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.8-9C.7 8.9 2.2 5.5 5.4 4.6 7.7 4 9.9 5.1 12 7c2.1-1.9 4.3-3 6.6-2.4 3.2.9 4.7 4.3 3.2 7.4-2.3 4.4-9.8 9-9.8 9z"/></svg></button>
+        <div class="dcard-body">
+          <h3>PATAGONIA</h3>
+          <p>Granite cathedrals at the end of the world.</p>
+          <div class="dcard-meta"><span class="micro light">6 EXPERIENCES</span><span class="micro light">EXPLORE PATAGONIA <span class="arr">→</span></span></div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COLLECTIONS ============ -->
+<section class="sec-pad" id="collections" style="background:var(--sand)">
+  <div class="container">
+    <header class="sec-head" style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:1.6rem">
+      <div>
+        <span class="micro gold"><span class="rule"></span>02 — TRAVEL COLLECTIONS</span>
+        <h2 class="h2" data-split>TRAVEL <em>your way.</em></h2>
+      </div>
+      <a class="tlink" href="experiences.html">ALL EXPERIENCES <span class="tl-line"></span><span class="arr">→</span></a>
+    </header>
+    <div class="ecols" data-elastic>
+      <a class="ecol elastic-item is-active" data-default href="experiences.html">
+        <img src="assets/img/col-luxury.jpg" alt="Overwater villa pool at dusk" loading="lazy">
+        <span class="col-arrow" aria-hidden="true">→</span>
+        <span class="ecol-tab" aria-hidden="true">LUXURY ESCAPES</span>
+        <div class="ecol-body">
+          <span class="micro light">COLLECTION — 34 JOURNEYS</span>
+          <h3>LUXURY<br>ESCAPES</h3>
+          <span class="c-count">Villas, yachts and the art of doing nothing well.</span>
+        </div>
+      </a>
+      <a class="ecol elastic-item" href="experiences.html">
+        <img src="assets/img/col-adventure.jpg" alt="Hiker on an alpine ridge" loading="lazy">
+        <span class="col-arrow" aria-hidden="true">→</span>
+        <span class="ecol-tab" aria-hidden="true">ADVENTURE</span>
+        <div class="ecol-body">
+          <span class="micro light">COLLECTION — 28 JOURNEYS</span>
+          <h3>ADVENTURE</h3>
+          <span class="c-count">Summits, deserts and stories told at altitude.</span>
+        </div>
+      </a>
+      <a class="ecol elastic-item" href="experiences.html">
+        <img src="assets/img/col-culture.jpg" alt="Incense smoke in a Kyoto temple" loading="lazy">
+        <span class="col-arrow" aria-hidden="true">→</span>
+        <span class="ecol-tab" aria-hidden="true">CULTURAL JOURNEYS</span>
+        <div class="ecol-body">
+          <span class="micro light">COLLECTION — 41 JOURNEYS</span>
+          <h3>CULTURAL<br>JOURNEYS</h3>
+          <span class="c-count">Temples at dawn, tables with locals.</span>
+        </div>
+      </a>
+      <a class="ecol elastic-item" href="experiences.html">
+        <img src="assets/img/col-romance.jpg" alt="Private beach dinner at sunset" loading="lazy">
+        <span class="col-arrow" aria-hidden="true">→</span>
+        <span class="ecol-tab" aria-hidden="true">ROMANTIC GETAWAYS</span>
+        <div class="ecol-body">
+          <span class="micro light">COLLECTION — 19 JOURNEYS</span>
+          <h3>ROMANTIC<br>GETAWAYS</h3>
+          <span class="c-count">For two people and one very good decision.</span>
+        </div>
+      </a>
+    </div>
+    <p class="ecols-note micro" aria-hidden="true">HOVER OR TAB THROUGH — EACH WORLD UNFOLDS</p>
+  </div>
+</section>
+
+<!-- ============ FEATURED JOURNEY ============ -->
+<section class="journey sec-pad" data-journey>
+  <div class="container">
+    <header class="sec-head">
+      <span class="micro" style="color:var(--gold)"><span class="rule"></span>03 — FEATURED JOURNEY</span>
+      <h2 class="h2" data-split>THE AMALFI<br><em>experience.</em></h2>
+      <div class="journey-meta rv">
+        <div class="jm"><div class="k">DURATION</div><div class="v">7 DAYS</div></div>
+        <div class="jm"><div class="k">FROM</div><div class="v">$4,800 / PERSON</div></div>
+        <div class="jm"><div class="k">BEST SEASON</div><div class="v">APR – JUN</div></div>
+      </div>
+    </header>
+    <div class="journey-grid">
+      <div class="journey-visual">
+        <div class="journey-visual-sticky">
+          <img src="assets/img/jr-arrive.jpg" alt="Arriving on the Amalfi Coast" class="show">
+          <img src="assets/img/jr-positano.jpg" alt="Morning balcony over Positano" loading="lazy">
+          <img src="assets/img/jr-boat.jpg" alt="Private boat in an Amalfi cove" loading="lazy">
+          <img src="assets/img/hero-amalfi.jpg" alt="The Amalfi Coast at golden hour" loading="lazy">
+          <span class="jv-tag micro light">DAY BY DAY</span>
+          <span class="jv-day">DAY 01</span>
+        </div>
+      </div>
+      <div class="journey-days">
+        <div class="journey-rail">
+          <span class="jrail-progress" aria-hidden="true"></span>
+          <div class="jday active" data-day="DAY 01">
+            <span class="jd-num">DAY 01 — NAPLES</span>
+            <h3>ARRIVE IN NAPLES</h3>
+            <p>Land in Italy's chaos capital. Private transfer down the coast, first pizza where it was invented, sunset on your cliffside terrace.</p>
+          </div>
+          <div class="jday" data-day="DAY 02">
+            <span class="jd-num">DAY 02 — POSITANO</span>
+            <h3>DISCOVER POSITANO</h3>
+            <p>A private orientation through the staircases — linen shops, the hidden bar, the right beach club — then the afternoon is yours.</p>
+          </div>
+          <div class="jday" data-day="DAY 03">
+            <span class="jd-num">DAY 03 — AT SEA</span>
+            <h3>PRIVATE BOAT EXPERIENCE</h3>
+            <p>The coast as it was meant to be seen: from the water. Swim coves, prosecco on the bow, lunch at a dock-only trattoria in Nerano.</p>
+          </div>
+          <div class="jday" data-day="DAY 04">
+            <span class="jd-num">DAY 04 — AMALFI &amp; RAVELLO</span>
+            <h3>AMALFI COAST, IN FULL</h3>
+            <p>Striped-marble cloisters in the morning, Ravello's garden villas by golden hour, and a dinner you'll describe for years. Days 05–07 continue on the full itinerary.</p>
+            <div style="margin-top:1.6rem"><a class="btn btn-gold" data-magnetic href="detail.html?id=italy">VIEW FULL JOURNEY <span class="arr">→</span></a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY AURELIA ============ -->
+<section class="sec-pad">
+  <div class="container">
+    <header class="sec-head">
+      <span class="micro gold"><span class="rule"></span>04 — WHY AURELIA</span>
+      <h2 class="h2" data-split>TRAVEL SHOULD <em>feel personal.</em></h2>
+    </header>
+    <div class="why-grid">
+      <div class="why-item rv">
+        <svg class="w-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        <span class="w-num">01</span>
+        <h3>PERSONALIZED ITINERARIES</h3>
+        <p>Every journey starts from a blank page and a long conversation — never from a template.</p>
+      </div>
+      <div class="why-item rv">
+        <svg class="w-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        <span class="w-num">02</span>
+        <h3>LOCAL EXPERTS</h3>
+        <p>Designers who live where you travel. Their bar, their market, their sunrise spot.</p>
+      </div>
+      <div class="why-item rv">
+        <svg class="w-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2l2.6 6.3L21 9.2l-5 4.4 1.6 6.4L12 16.6 6.4 20l1.6-6.4-5-4.4 6.4-.9z"/></svg>
+        <span class="w-num">03</span>
+        <h3>HANDPICKED EXPERIENCES</h3>
+        <p>We decline 9 of every 10 things we're offered. What remains is the 1 worth your time.</p>
+      </div>
+      <div class="why-item rv">
+        <svg class="w-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 13a8 8 0 1 1 16 0"/><rect x="2" y="13" width="4.5" height="6" rx="2"/><rect x="17.5" y="13" width="4.5" height="6" rx="2"/></svg>
+        <span class="w-num">04</span>
+        <h3>24/7 TRAVEL SUPPORT</h3>
+        <p>A human on the line at 3 AM, in your timezone, when the ferry cancels. It happens.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WORLD MAP ============ -->
+<section class="wmap-sec sec-pad">
+  <div class="container">
+    <header class="sec-head">
+      <span class="micro gold"><span class="rule"></span>05 — THE WORLD AT A GLANCE</span>
+      <h2 class="h2" data-split>EIGHT PLACES <em>we know by heart.</em></h2>
+    </header>
+    <div class="wmap-wrap rv" data-wmap>
+      <svg viewBox="0 0 1000 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+      <div class="map-tip" role="status"></div>
+      <div class="map-panel" aria-label="Destination preview">
+        <button class="map-close" aria-label="Close preview">✕</button>
+        <div class="mp-img"><img src="assets/img/dest-japan.jpg" alt=""></div>
+        <div class="mp-body">
+          <span class="micro gold mp-cat">KYOTO &amp; BEYOND</span>
+          <h3>JAPAN</h3>
+          <p class="mp-meta">BEST MAR – MAY · 10–14 DAYS · FROM $3,200 / PERSON</p>
+          <a class="tlink" href="detail.html?id=japan">EXPLORE <span class="tl-line"></span><span class="arr">→</span></a>
+        </div>
+      </div>
+      <span class="wmap-hint micro">HOVER A POINT — CLICK TO PREVIEW THE JOURNEY</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOURNAL TEASER ============ -->
+<section class="sec-pad" id="journal">
+  <div class="container">
+    <header class="sec-head" style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:1.6rem">
+      <div>
+        <span class="micro gold"><span class="rule"></span>06 — TRAVEL STORIES</span>
+        <h2 class="h2" data-split>NOTES FROM <em>the road.</em></h2>
+      </div>
+      <a class="tlink" href="journal.html">READ THE JOURNAL <span class="tl-line"></span><span class="arr">→</span></a>
+    </header>
+    <div class="journal-grid">
+      <a class="jfeat" href="article.html?id=48-hours-kyoto">
+        <img src="assets/img/journal-kyoto.jpg" alt="A quiet Kyoto alley at dawn" loading="lazy">
+        <div class="jfeat-body">
+          <span class="micro light">FEATURED — DESTINATIONS</span>
+          <h3>48 HOURS IN KYOTO</h3>
+          <span class="micro light">EMI TANAKA · AUG 12, 2026 · 7 MIN READ</span>
+        </div>
+      </a>
+      <div class="jsmall">
+        <a class="jcard" href="article.html?id=secret-beaches-greece">
+          <div class="jc-img"><img src="assets/img/journal-greece.jpg" alt="Hidden Greek cove" loading="lazy"></div>
+          <div>
+            <span class="jcat">INSPIRATION</span>
+            <h4>THE SECRET BEACHES OF GREECE</h4>
+            <div class="jc-meta">NICO PAPPAS · 5 MIN</div>
+          </div>
+        </a>
+        <a class="jcard" href="article.html?id=morocco-next-adventure">
+          <div class="jc-img"><img src="assets/img/dest-morocco.jpg" alt="Moroccan riad" loading="lazy"></div>
+          <div>
+            <span class="jcat">ADVENTURE</span>
+            <h4>WHY MOROCCO SHOULD BE YOUR NEXT ADVENTURE</h4>
+            <div class="jc-meta">YUSRA BENALI · 6 MIN</div>
+          </div>
+        </a>
+        <a class="jcard" href="article.html?id=art-of-slow-travel">
+          <div class="jc-img"><img src="assets/img/journal-slow.jpg" alt="Train window through mountains" loading="lazy"></div>
+          <div>
+            <span class="jcat">TRAVEL TIPS</span>
+            <h4>THE ART OF SLOW TRAVEL</h4>
+            <div class="jc-meta">AMELIE ROUX · 4 MIN</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIAL ============ -->
+<section class="testi">
+  <img src="assets/img/testimonial.jpg" alt="Candlelit terrace above the Mediterranean at dusk" loading="lazy">
+  <div class="testi-inner">
+    <span class="micro light rv">ELENA &amp; MARCUS — TRAVELED TO ITALY</span>
+    <blockquote class="rv" style="margin-top:1.6rem">“Every detail was considered. We simply had to enjoy the journey.”</blockquote>
+    <span class="micro light rv">SEVEN DAYS — THE AMALFI EXPERIENCE</span>
+  </div>
+</section>
+
+<!-- ============ PLANNER ============ -->
+<section class="planner sec-pad" id="plan">
+  <div class="container planner-grid">
+    <div>
+      <span class="micro" style="color:var(--gold)"><span class="rule"></span>07 — PLAN YOUR JOURNEY</span>
+      <h2 class="h2" data-split style="margin-top:1.2rem">WHERE SHOULD<br><em>we take you?</em></h2>
+      <p class="rv" style="color:rgba(250,248,243,.75);margin-top:1.5rem;max-width:42ch">Answer four questions and a dedicated travel designer will sketch your first itinerary — free, within 24 hours, no obligation.</p>
+      <ul class="rv" style="margin-top:2rem;display:flex;flex-direction:column;gap:.9rem;color:rgba(250,248,243,.75);font-size:.92rem">
+        <li>✦ &nbsp;Human designers, not algorithms</li>
+        <li>✦ &nbsp;Transparent pricing, no booking fees</li>
+        <li>✦ &nbsp;Adjust anything until it feels right</li>
+      </ul>
+    </div>
+    <form class="plan-form rv" data-planner>
+      <div class="pf-field">
+        <span class="k">WHERE DO YOU WANT TO GO?</span>
+        <select class="pf-select" data-p="dest" aria-label="Choose a destination"></select>
+      </div>
+      <div class="pf-field" style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
+        <div>
+          <span class="k">WHEN?</span>
+          <select class="pf-select" data-p="when" aria-label="When">
+            <option value="">FLEXIBLE</option><option>MARCH</option><option>APRIL</option><option>MAY</option><option>JUNE</option><option>JULY</option><option>AUGUST</option><option>SEPTEMBER</option><option>OCTOBER</option><option>NOVEMBER</option><option>DECEMBER</option><option>JANUARY</option><option>FEBRUARY</option>
+          </select>
+        </div>
+        <div>
+          <span class="k">HOW MANY TRAVELERS?</span>
+          <select class="pf-select" data-p="travelers" aria-label="How many travelers">
+            <option value="1">JUST ME</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option><option value="5">5+</option>
+          </select>
+        </div>
+      </div>
+      <div class="pf-field">
+        <span class="k">WHAT KIND OF EXPERIENCE?</span>
+        <div class="pf-pills">
+          <button type="button" class="pf-pill" data-style="RELAX" aria-pressed="false">Relax</button>
+          <button type="button" class="pf-pill" data-style="ADVENTURE" aria-pressed="false">Adventure</button>
+          <button type="button" class="pf-pill" data-style="CULTURE" aria-pressed="false">Culture</button>
+          <button type="button" class="pf-pill" data-style="ROMANCE" aria-pressed="false">Romance</button>
+          <button type="button" class="pf-pill" data-style="LUXURY" aria-pressed="false">Luxury</button>
+        </div>
+      </div>
+      <div>
+        <button class="btn btn-gold btn-lg" data-magnetic type="submit">BUILD MY JOURNEY <span class="arr">→</span></button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final-cta">
+  <img src="assets/img/cta.jpg" alt="Airplane wing over a golden coastline" loading="lazy">
+  <div class="wtrail" data-trail aria-hidden="true">
+    <span class="wtrail-hint micro light">✦ &nbsp;WAVE YOUR CURSOR — WANDER A LITTLE</span>
+  </div>
+  <div class="final-cta-inner container">
+    <span class="micro light rv">AURELIA TRAVEL — SINCE 2008</span>
+    <h2 class="h-hero rv" style="margin-block:1.2rem 2.4rem">YOUR NEXT<br>CHAPTER <em>starts here.</em></h2>
+    <div class="hero-ctas rv">
+      <a class="btn btn-gold btn-lg" data-magnetic href="booking.html">PLAN YOUR JOURNEY <span class="arr">→</span></a>
+      <a class="btn btn-line light" data-magnetic href="destinations.html">KEEP EXPLORING</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <a class="nav-logo" href="index.html">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2 10 10 2-10 2-2 10-2-10-10-2 10-2z"/></svg>
+        AURELIA
+      </a>
+      <p>Curated journeys for people who want to experience more than a destination. Est. 2008.</p>
+      <form class="newsletter" onsubmit="event.preventDefault();window.__aureliaNews?.(this)">
+        <input type="email" placeholder="NOTES FROM THE ROAD — MONTHLY" aria-label="Email for newsletter" required>
+        <button type="submit">JOIN →</button>
+      </form>
+    </div>
+    <nav aria-label="Footer — destinations">
+      <h4>DESTINATIONS</h4>
+      <div class="footer-links">
+        <a href="detail.html?id=italy">Italy</a><a href="detail.html?id=japan">Japan</a><a href="detail.html?id=greece">Greece</a>
+        <a href="detail.html?id=morocco">Morocco</a><a href="detail.html?id=switzerland">Switzerland</a><a href="detail.html?id=maldives">Maldives</a>
+      </div>
+    </nav>
+    <nav aria-label="Footer — company">
+      <h4>COMPANY</h4>
+      <div class="footer-links">
+        <a href="about.html">About</a><a href="experiences.html">Experiences</a><a href="index.html#collections">Collections</a>
+        <a href="journal.html">Journal</a><a href="booking.html">Book a Journey</a>
+      </div>
+    </nav>
+    <nav aria-label="Footer — support">
+      <h4>SUPPORT</h4>
+      <div class="footer-links">
+        <a href="article.html?id=art-of-slow-travel">Travel Tips</a><a href="booking.html">Start Planning</a>
+        <a href="#">FAQ</a><a href="#">Privacy</a><a href="#">Terms</a>
+      </div>
+    </nav>
+  </div>
+  <div class="container footer-meta">
+    <span>© 2026 AURELIA TRAVEL — PORTFOLIO CONCEPT</span>
+    <span>THE WORLD, BEAUTIFULLY EXPERIENCED.</span>
+  </div>
+  <div class="footer-word" aria-hidden="true">AURELIA</div>
+</footer>
+
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="assets/vendor/lenis.min.js" defer></script>
+<script type="module">
+  import('./js/main.js').then(m=>{
+    window.__aureliaNews = (form)=>{ if(!form.reportValidity())return; m.toast('Welcome aboard — first letter arrives soon ✦'); form.reset(); };
+    return import('./js/home.js');
+  });
+</script>
+</body>
+</html>
